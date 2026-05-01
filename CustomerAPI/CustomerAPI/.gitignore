@@ -1,0 +1,77 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build Folders
+bin/
+obj/
+out/
+artifacts/
+**/bin/
+**/obj/
+
+# NuGet
+*.nupkg
+.packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+*.log
+TestResults/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# ASP.NET
+appsettings.*.json
+secrets.json
+secrets.*
+*.Publish.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.env
+venv/
+env/
+ENV/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# JetBrains
+*.sln.DotSettings.user
+
+# Ignore publish output
+publish/
+
+# Misc
+*.cache
+*.db
+*.bak
+*.backup
+
+# End of file
